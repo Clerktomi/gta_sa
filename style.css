@@ -1,0 +1,56 @@
+body{
+    background-image: url(wp2375511-grand-theft-auto-san-andreas-hd-wallpapers.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.logo{
+    text-align: center;
+    font-size: 50px;
+    background-color: rgba(0, 0, 0, 0.54);
+    border-radius: 5px;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+}
+
+.div1, .div2{
+    background-color: rgba(0, 0, 0, 0.681);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.div1{
+    width: 60%;
+}
+
+.div{
+    width: 35%;
+}
+
+iframe{
+    border-radius: 5px;
+}
+
+.fo{
+    display: flex;
+    justify-content: space-around;
+}
+
+.kep{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.div_b1, .div_b2{
+    width: 47%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
